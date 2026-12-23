@@ -1,0 +1,8 @@
+flask
+transformers<5
+torch
+librosa
+numpy
+opencv-python<5
+deepface
+tf-keras

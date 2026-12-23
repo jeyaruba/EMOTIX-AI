@@ -1,0 +1,18 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>EMOTIX AI</title>
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@600;800&family=Inter&display=swap" rel="stylesheet"><link rel="stylesheet" href="style.css">
+<canvas id="bg"></canvas><div id="glow"></div>
+<nav><b>EMOTIX AI</b><a href="#home">Home</a><a href="#face">Face</a><a href="#voice">Voice</a><a href="#text">Text</a><a href="#fusion">Fusion</a><a href="#galaxy">Galaxy</a><a href="#companion">Companion</a><a href="#history">History</a><a href="#about">About</a></nav>
+<main>
+<section id="home"><h1>EMOTIX AI</h1><p>BEYOND THE FACE, INTO THE FEELINGS.</p><a class="btn" href="#face">Start Analysis</a> <a class="btn" href="#about">Explore Features</a></section>
+<section id="face"><h2>Face scanner</h2><button id="cam">Start camera</button> <button id="snap">Analyse frame</button> <label>Or upload an image <input type="file" id="img" accept="image/*"></label><div class="scan"><video id="video" autoplay muted playsinline></video><canvas id="shot"></canvas></div><label><input type="checkbox" id="live"> Live prediction every 2 seconds</label></section>
+<section id="voice"><h2>Voice analyser</h2><button id="rec">Record</button> <label>Or upload audio <input type="file" id="aud" accept="audio/*"></label><canvas id="wave" width="600" height="100"></canvas></section>
+<section id="text"><h2>Text analyser</h2><textarea id="txt" rows="4" maxlength="1000" placeholder="Write a sentence in English"></textarea><button id="go">Analyse text</button><p id="words"></p></section>
+<section id="fusion"><h2>Multimodal analysis</h2><p>Uses your latest face, voice and text results.</p><button id="fuse">Combine results</button></section>
+<section id="galaxy"><h2>Emotion galaxy</h2><div id="moods"></div></section>
+<section id="companion"><h2>Companion</h2><p>A scripted helper, not a therapist. It cannot know how you feel.</p><div class="orb"></div><div id="chat" aria-live="polite"></div><input id="msg" placeholder="Try: breathe, affirm, activity"><button id="send">Send</button></section>
+<section id="history"><h2>History</h2><a class="btn" href="/api/report">Export CSV</a> <button id="del">Delete history</button><canvas id="pie"></canvas><canvas id="line"></canvas></section>
+<section id="about"><h2>About</h2><p>Estimates expressed emotion from face, voice and text using pretrained models (DeepFace, wav2vec2, DistilRoBERTa). Results are model guesses, can be wrong or biased, and are not a diagnosis.</p></section>
+<div id="out" hidden><h3 id="res" aria-live="polite"></h3><canvas id="chart"></canvas></div>
+<label id="save"><input type="checkbox" id="consent"> Save my results to history on this computer</label>
+</main>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script><script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script><script src="app.js"></script></html>
